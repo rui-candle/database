@@ -1,18 +1,21 @@
-code,name,parent_code,account_type,normal_balance,is_header
-1000,Assets,,Asset,debit,true
-1100,Current Assets,1000,Asset,debit,true
-1110,Cash on Hand,1100,Asset,debit,false
-1120,Bank Accounts,1100,Asset,debit,true
-1121,Main Checking Account,1120,Asset,debit,false
-1200,Accounts Receivable,1100,Asset,debit,false
-2000,Liabilities,,Liability,credit,true
-2100,Current Liabilities,2000,Liability,credit,true
-2110,Accounts Payable,2100,Liability,credit,false
-3000,Equity,,Equity,credit,true
-3100,Owner's Equity,3000,Equity,credit,false
-4000,Revenue,,Revenue,credit,true
-4100,Sales Revenue,4000,Revenue,credit,false
-5000,Expenses,,Expense,debit,true
-5100,Operating Expenses,5000,Expense,debit,true
-5110,Rent Expense,5100,Expense,debit,false
-5120,Utilities Expense,5100,Expense,debit,false
+code,name,parent_code,account_type,normal_balance,currency_code,default_tax_rate_name,is_header
+1000,Assets,,Asset,debit,,,true
+1100,Current Assets,1000,Asset,debit,,,true
+1110,Cash on Hand,1100,Asset,debit,IDR,,false
+1120,Bank Accounts,1100,Asset,debit,,,true
+1121,Main Checking Account,1120,Asset,debit,IDR,,false
+1122,USD Savings Account,1120,Asset,debit,USD,,false
+1200,Accounts Receivable,1100,Asset,debit,,,false
+2000,Liabilities,,Liability,credit,,,true
+2100,Current Liabilities,2000,Liability,credit,,,true
+2110,Accounts Payable,2100,Liability,credit,,,false
+2120,Taxes Payable,2100,Liability,credit,,,true
+2121,VAT Payable,2120,Liability,credit,,,false
+3000,Equity,,Equity,credit,,,true
+3100,Owner's Equity,3000,Equity,credit,,,false
+4000,Revenue,,Revenue,credit,,,true
+4100,Sales Revenue,4000,Revenue,credit,,VAT 11%,false
+5000,Expenses,,Expense,debit,,,true
+5100,Operating Expenses,5000,Expense,debit,,,true
+5110,Rent Expense,5100,Expense,debit,,,false
+5120,Utilities Expense,5100,Expense,debit,,,false
