@@ -102,7 +102,6 @@ CREATE TABLE public.journal_entries (
     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
     reference_number VARCHAR(100) UNIQUE NOT NULL,
     description TEXT,
-    entry_timestamp TIMESTAMP WITH TIME ZONE DEFAULT (now() AT TIME ZONE 'utc'), 
     transaction_date DATE NOT NULL,
     currency_code VARCHAR(3) REFERENCES public.currencies(code) ON DELETE RESTRICT NOT NULL,
     exchange_rate NUMERIC(15, 6) NOT NULL DEFAULT 1.0, -- Rate at transaction time
